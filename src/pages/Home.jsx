@@ -103,7 +103,7 @@ const Home = () => {
             <a 
               href="/Jecelyn grizha-resume.pdf" 
               download="Jecelyn grizha-resume.pdf"
-              className="cta-buttCon primary"
+              className="cta-button primary"
             >
               Download CV
             </a>
