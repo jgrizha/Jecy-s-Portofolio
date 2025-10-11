@@ -101,9 +101,9 @@ const Home = () => {
           
           <div className="cta-buttons">
             <a 
-              href="/assets/Jecelyn_CV.pdf" 
+              href="/Jecelyn grizha-resume.pdf" 
               download="Jecelyn grizha-resume.pdf"
-              className="cta-button primary"
+              className="cta-buttCon primary"
             >
               Download CV
             </a>
